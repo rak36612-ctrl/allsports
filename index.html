@@ -1,0 +1,1832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Sports | Premium Sports Showroom Catalog | Muddinapalya Bangalore</title>
+    
+    <!-- Meta Tags for SEO -->
+    <meta name="description" content="Browse All Sports Showroom catalog in Muddinapalya, Bangalore. Explore premium gear for Cricket, Badminton, Football, Gym, Fitness & Athletics. Check stock via WhatsApp at +91 97105 05057.">
+    <meta name="keywords" content="All Sports Bangalore, Sports Equipment Muddinapalya, Cricket Bats Bangalore, Badminton Net Nagarbhavi, Gym Weights Karnataka">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Design System & Core Variables */
+        :root {
+            --primary: #FF4500; /* Volt Orange */
+            --primary-hover: #E03E00;
+            --accent-volt: #CCFF00;
+            --bg-dark: #090E17; /* Slate Black */
+            --bg-card: #121A26; /* Deep navy-gray card */
+            --bg-light: #1A2433;
+            --text-main: #F8FAFC;
+            --text-muted: #94A3B8;
+            --glass-bg: rgba(9, 14, 23, 0.8);
+            --glass-border: rgba(255, 255, 255, 0.08);
+            --shadow-premium: 0 10px 30px -10px rgba(0, 0, 0, 0.6);
+            --transition-smooth: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+
+            /* Category Specific Theme Colors */
+            --theme-cricket: #FF8A00;
+            --theme-rackets: #00A3FF;
+            --theme-team: #00E575;
+            --theme-fitness: #C000FF;
+            --theme-running: #FFD600;
+            --theme-accs: #FF006B;
+        }
+
+        /* Base Resets & Typography */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            overflow-x: hidden;
+            line-height: 1.5;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Rajdhani', sans-serif;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition-smooth);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Container Utility */
+        .container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg-dark);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--bg-card);
+            border-radius: 4px;
+            border: 2px solid var(--bg-dark);
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--primary);
+        }
+
+        /* Top Bar Ticker */
+        .top-ticker {
+            background: #000;
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            color: var(--accent-volt);
+            padding: 8px 0;
+            border-bottom: 1px solid var(--glass-border);
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            z-index: 100;
+        }
+
+        .ticker-wrap {
+            display: inline-block;
+            animation: marquee 30s linear infinite;
+            padding-left: 100%;
+        }
+
+        .ticker-item {
+            display: inline-block;
+            margin-right: 50px;
+            text-transform: uppercase;
+        }
+
+        .ticker-item i {
+            margin-right: 8px;
+        }
+
+        @keyframes marquee {
+            0% { transform: translate3d(0, 0, 0); }
+            100% { transform: translate3d(-100%, 0, 0); }
+        }
+
+        /* Glassmorphic Header Navigation */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 99;
+            background: var(--glass-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--glass-border);
+            transition: var(--transition-smooth);
+        }
+
+        header.scrolled {
+            padding: 4px 0;
+            background: rgba(9, 14, 23, 0.95);
+            box-shadow: 0 10px 20px -10px rgba(0, 0, 0, 0.5);
+        }
+
+        .header-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 0;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #fff;
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        .logo i {
+            font-size: 26px;
+            color: var(--primary);
+            transform: rotate(-10deg);
+        }
+
+        /* Menu Links */
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-link {
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-muted);
+            position: relative;
+            padding: 8px 0;
+        }
+
+        .nav-link:hover, .nav-link.active {
+            color: #fff;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 100%;
+        }
+
+        /* Mobile Menu Button */
+        .mobile-toggle {
+            display: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: #fff;
+        }
+
+        /* Header Action elements */
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .header-btn {
+            background: var(--primary);
+            color: #fff;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 15px rgba(255, 69, 0, 0.2);
+            transition: var(--transition-smooth);
+        }
+
+        .header-btn:hover {
+            background: var(--primary-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 69, 0, 0.3);
+        }
+
+        /* Hero Showcase Section */
+        .hero {
+            position: relative;
+            padding: 60px 0;
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+            background: radial-gradient(circle at 80% 20%, rgba(255, 69, 0, 0.08) 0%, transparent 60%);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .hero-tag {
+            display: inline-block;
+            background: rgba(255, 69, 0, 0.12);
+            color: var(--primary);
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 24px;
+            text-transform: uppercase;
+            border: 1px solid rgba(255, 69, 0, 0.25);
+        }
+
+        .hero-title {
+            font-size: clamp(36px, 5vw, 60px);
+            line-height: 1.1;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+
+        .hero-title span {
+            color: var(--primary);
+        }
+
+        .hero-desc {
+            font-size: 17px;
+            color: var(--text-muted);
+            margin-bottom: 35px;
+            max-width: 580px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 26px;
+            border-radius: 30px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            font-family: inherit;
+            border: none;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: #fff;
+            box-shadow: 0 8px 20px rgba(255, 69, 0, 0.3);
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-hover);
+            transform: translateY(-3px);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #fff;
+            border: 2px solid var(--glass-border);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: #fff;
+            transform: translateY(-3px);
+        }
+
+        /* Hero Image Panel */
+        .hero-img-box {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-circle-bg {
+            position: absolute;
+            width: 90%;
+            aspect-ratio: 1;
+            background: radial-gradient(circle, rgba(255, 69, 0, 0.1) 0%, transparent 60%);
+            border-radius: 50%;
+            border: 1px dashed rgba(255, 69, 0, 0.15);
+            animation: rotateBg 50s linear infinite;
+        }
+
+        @keyframes rotateBg {
+            to { transform: rotate(360deg); }
+        }
+
+        .hero-banner-img {
+            position: relative;
+            z-index: 5;
+            width: 90%;
+            border-radius: 20px;
+            filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.45));
+            border: 1px solid var(--glass-border);
+            transition: transform 0.5s ease;
+        }
+
+        .hero-img-box:hover .hero-banner-img {
+            transform: translateY(-8px);
+        }
+
+        /* Circular Categories Row (Matches template circle layout) */
+        .categories {
+            padding: 60px 0;
+            border-top: 1px solid var(--glass-border);
+            border-bottom: 1px solid var(--glass-border);
+            background: rgba(9, 14, 23, 0.3);
+        }
+
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 24px;
+        }
+
+        .category-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .category-circle {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: #E8EEF5; /* Soft visual circle background */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            box-shadow: var(--shadow-premium);
+            transition: var(--transition-smooth);
+            border: 2px solid transparent;
+            margin-bottom: 14px;
+        }
+
+        .category-circle i {
+            font-size: 40px;
+            z-index: 2;
+            transition: var(--transition-smooth);
+        }
+
+        /* Assigning colors matching categories to circles */
+        .category-card.cricket i { color: var(--theme-cricket); }
+        .category-card.rackets i { color: var(--theme-rackets); }
+        .category-card.team i { color: var(--theme-team); }
+        .category-card.fitness i { color: var(--theme-fitness); }
+        .category-card.running i { color: var(--theme-running); }
+        .category-card.accs i { color: var(--theme-accs); }
+
+        .category-card:hover .category-circle {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+            background: #fff;
+        }
+
+        .category-card:hover .category-circle i {
+            transform: scale(1.15) rotate(8deg);
+        }
+
+        .category-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #fff;
+            transition: var(--transition-smooth);
+        }
+
+        .category-card:hover .category-title {
+            color: var(--primary);
+        }
+
+        /* Inspirational Dark Banner Section */
+        .brand-banner {
+            background: #0E131F;
+            padding: 40px 0;
+            border-bottom: 1px solid var(--glass-border);
+            text-align: center;
+        }
+
+        .banner-text {
+            font-size: clamp(15px, 2vw, 20px);
+            max-width: 950px;
+            margin: 0 auto;
+            color: #E2E8F0;
+            font-weight: 400;
+            line-height: 1.6;
+        }
+
+        .banner-text i {
+            display: inline-block;
+            background: var(--bg-card);
+            border: 1px solid var(--glass-border);
+            padding: 6px 10px;
+            border-radius: 6px;
+            margin: 0 4px;
+            font-size: 15px;
+            color: var(--accent-volt);
+            vertical-align: middle;
+        }
+
+        /* Catalog Section */
+        .catalog {
+            padding: 80px 0;
+            position: relative;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .section-title {
+            font-size: 32px;
+            position: relative;
+            padding-left: 14px;
+        }
+
+        .section-title::before {
+            content: '';
+            position: absolute;
+            left: 0; top: 4px; width: 4px; height: 26px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+
+        /* Search input inside Catalog */
+        .catalog-search-box {
+            position: relative;
+            display: flex;
+            align-items: center;
+            width: 100%;
+            max-width: 320px;
+        }
+
+        .catalog-search-input {
+            width: 100%;
+            background: var(--bg-card);
+            border: 1px solid var(--glass-border);
+            border-radius: 30px;
+            padding: 10px 20px;
+            padding-right: 44px;
+            color: #fff;
+            outline: none;
+            font-family: inherit;
+            font-size: 14px;
+            transition: var(--transition-smooth);
+        }
+
+        .catalog-search-input:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 10px rgba(255, 69, 0, 0.15);
+        }
+
+        .catalog-search-box i {
+            position: absolute;
+            right: 18px;
+            color: var(--text-muted);
+        }
+
+        /* Filter Tabs list */
+        .filter-tabs {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+            border-bottom: 1px solid var(--glass-border);
+            padding-bottom: 16px;
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: 1px solid var(--glass-border);
+            color: var(--text-muted);
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            text-transform: uppercase;
+            font-family: inherit;
+            transition: var(--transition-smooth);
+        }
+
+        .tab-btn:hover, .tab-btn.active {
+            background: var(--bg-light);
+            color: #fff;
+            border-color: var(--primary);
+        }
+
+        /* Small Cards Grid Layout (requested "small small cards") */
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+            gap: 20px;
+        }
+
+        /* Catalog Item Cards (No prices, small compact, real images) */
+        .catalog-card {
+            background: var(--bg-card);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            transition: var(--transition-smooth);
+            height: 100%;
+        }
+
+        .catalog-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(255, 69, 0, 0.2);
+            box-shadow: var(--shadow-premium);
+        }
+
+        /* Colored top indicator line mapping category */
+        .catalog-card::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 3px;
+            background: var(--theme-color, var(--primary));
+        }
+
+        /* Styled visual box containing the real sports item image (template themed background) */
+        .card-img-box {
+            width: 100%;
+            height: 110px;
+            background: #E8EEF5; /* Soft light gray card background matches template */
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid var(--glass-border);
+            position: relative;
+        }
+
+        .card-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-smooth);
+        }
+
+        .catalog-card:hover .card-img-box img {
+            transform: scale(1.1);
+        }
+
+        .card-tag {
+            font-size: 10px;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: var(--theme-color, var(--primary));
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+        }
+
+        .card-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 12px;
+            line-height: 1.3;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            height: 36px;
+        }
+
+        /* Direct WhatsApp stock checker button */
+        .card-inquire-btn {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--glass-border);
+            color: var(--text-muted);
+            padding: 8px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            transition: var(--transition-smooth);
+        }
+
+        .card-inquire-btn i {
+            color: #25D366; /* WhatsApp green */
+            font-size: 13px;
+        }
+
+        .catalog-card:hover .card-inquire-btn {
+            background: #25D366;
+            color: #fff;
+            border-color: #25D366;
+            box-shadow: 0 4px 10px rgba(37, 211, 102, 0.2);
+        }
+
+        /* Marquee Footer Ticker */
+        .marquee-footer {
+            background: #000;
+            padding: 16px 0;
+            border-top: 1px solid var(--glass-border);
+            border-bottom: 1px solid var(--glass-border);
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .marquee-container {
+            display: inline-block;
+            animation: marquee 20s linear infinite;
+        }
+
+        .marquee-text {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: clamp(14px, 2vw, 18px);
+            font-weight: 700;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .marquee-text span {
+            margin: 0 40px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .marquee-text i {
+            color: var(--primary);
+            font-size: 14px;
+        }
+
+        /* Store Profile Contact section */
+        .contact {
+            padding: 80px 0;
+            background: radial-gradient(circle at 10% 80%, rgba(255, 69, 0, 0.03) 0%, transparent 50%);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .info-card {
+            background: var(--bg-card);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 30px;
+        }
+
+        .info-title {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #fff;
+            border-left: 4px solid var(--primary);
+            padding-left: 14px;
+        }
+
+        .info-desc {
+            color: var(--text-muted);
+            margin-bottom: 24px;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-bottom: 24px;
+        }
+
+        .detail-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+        }
+
+        .detail-icon {
+            background: rgba(255, 69, 0, 0.08);
+            color: var(--primary);
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            flex-shrink: 0;
+            border: 1px solid rgba(255, 69, 0, 0.15);
+        }
+
+        .detail-text h4 {
+            font-size: 15px;
+            color: #fff;
+            margin-bottom: 3px;
+        }
+
+        .detail-text p {
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+
+        .map-wrapper {
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid var(--glass-border);
+            height: 220px;
+            width: 100%;
+        }
+
+        .map-wrapper iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Inquiry Form */
+        .contact-form {
+            background: var(--bg-card);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .form-control {
+            width: 100%;
+            background: var(--bg-dark);
+            border: 1px solid var(--glass-border);
+            border-radius: 8px;
+            padding: 10px 14px;
+            color: #fff;
+            font-family: inherit;
+            font-size: 14px;
+            outline: none;
+            transition: var(--transition-smooth);
+        }
+
+        .form-control:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 10px rgba(255, 69, 0, 0.15);
+        }
+
+        textarea.form-control {
+            resize: none;
+            height: 100px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            justify-content: center;
+        }
+
+        /* Floating Widgets */
+        .floating-widget {
+            position: fixed;
+            z-index: 998;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 22px;
+            cursor: pointer;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            transition: var(--transition-smooth);
+        }
+
+        .floating-widget::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            top: 0;
+            left: 0;
+            animation: pulse-ring 2s infinite;
+            z-index: -1;
+        }
+
+        .floating-widget:hover {
+            transform: scale(1.1) translateY(-4px);
+        }
+
+        /* Floating call left */
+        .widget-call {
+            bottom: 30px;
+            left: 30px;
+            background: var(--primary);
+        }
+
+        .widget-call::before {
+            background: rgba(255, 69, 0, 0.4);
+        }
+
+        /* Floating whatsapp right */
+        .widget-whatsapp {
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+        }
+
+        .widget-whatsapp::before {
+            background: rgba(37, 211, 102, 0.4);
+        }
+
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); opacity: 0.8; }
+            50% { opacity: 0.5; }
+            100% { transform: scale(1.4); opacity: 0; }
+        }
+
+        .floating-widget .tooltip {
+            position: absolute;
+            background: #000;
+            color: #fff;
+            font-size: 11px;
+            font-weight: 600;
+            padding: 5px 10px;
+            border-radius: 4px;
+            white-space: nowrap;
+            opacity: 0;
+            pointer-events: none;
+            transition: var(--transition-smooth);
+        }
+
+        .widget-call .tooltip { left: 70px; transform: translateX(-10px); }
+        .widget-whatsapp .tooltip { right: 70px; transform: translateX(10px); }
+
+        .floating-widget:hover .tooltip {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        /* Toast notifications */
+        .toast {
+            position: fixed;
+            bottom: 100px;
+            right: -350px;
+            background: var(--bg-card);
+            border-left: 4px solid var(--primary);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border-radius: 4px;
+            padding: 14px 20px;
+            color: #fff;
+            z-index: 3000;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: right 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .toast.show {
+            right: 30px;
+        }
+
+        .toast i {
+            color: var(--primary);
+            font-size: 16px;
+        }
+
+        /* Footer styling */
+        footer {
+            background: #05080E;
+            padding: 50px 0 24px 0;
+            border-top: 1px solid var(--glass-border);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .footer-col h3 {
+            font-size: 17px;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .footer-col h3::after {
+            content: '';
+            display: block;
+            width: 25px;
+            height: 2px;
+            background: var(--primary);
+            margin-top: 6px;
+        }
+
+        .footer-about p {
+            color: var(--text-muted);
+            font-size: 13px;
+            line-height: 1.6;
+            margin-bottom: 16px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 10px;
+        }
+
+        .social-btn {
+            background: var(--bg-card);
+            border: 1px solid var(--glass-border);
+            color: var(--text-muted);
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition-smooth);
+        }
+
+        .social-btn:hover {
+            background: var(--primary);
+            color: #fff;
+            border-color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .footer-links a {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+            padding-left: 3px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid var(--glass-border);
+            padding-top: 24px;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 13px;
+        }
+
+        .footer-bottom span {
+            color: var(--primary);
+        }
+
+        /* responsive grid modifiers */
+        @media (max-width: 1024px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .hero-content {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            .hero-desc {
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .hero-img-box {
+                max-width: 380px;
+                margin: 0 auto;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-toggle {
+                display: block;
+            }
+            .nav-menu {
+                position: fixed;
+                top: 73px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 73px);
+                background: var(--bg-card);
+                flex-direction: column;
+                justify-content: center;
+                transition: var(--transition-smooth);
+                z-index: 90;
+                border-top: 1px solid var(--glass-border);
+            }
+            .nav-menu.open {
+                left: 0;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            .section-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .catalog-search-box {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TOP scrolling marquee showing key updates -->
+    <div class="top-ticker">
+        <div class="ticker-wrap">
+            <div class="ticker-item"><i class="fa-solid fa-store"></i> OPEN DAILY: 9:30 AM - 9:30 PM</div>
+            <div class="ticker-item"><i class="fa-solid fa-location-dot"></i> MUDDINAPALYA, BANGALORE</div>
+            <div class="ticker-item"><i class="fa-solid fa-shield-halved"></i> 100% GENUINE BRANDS</div>
+            <div class="ticker-item"><i class="fa-solid fa-truck"></i> DOORSTEP DELIVERY IN BANGALORE</div>
+            <div class="ticker-item"><i class="fa-solid fa-screwdriver-wrench"></i> BAT KNOCKING & NET STRINGING SERVICES</div>
+            <div class="ticker-item"><i class="fa-solid fa-phone"></i> CALL SHOWROOM: +91 97105 05057</div>
+        </div>
+    </div>
+
+    <!-- header / navbar navigation -->
+    <header id="header">
+        <div class="container header-container">
+            <div class="mobile-toggle" id="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            
+            <a href="#" class="logo">
+                <i class="fa-solid fa-bolt"></i>ALL<span>SPORTS</span>
+            </a>
+
+            <nav>
+                <ul class="nav-menu" id="nav-links">
+                    <li><a href="#" class="nav-link active">Home</a></li>
+                    <li><a href="#categories" class="nav-link">Categories</a></li>
+                    <li><a href="#catalog" class="nav-link">Showroom Catalog</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="https://wa.me/919710505057" target="_blank" class="header-btn">
+                    <i class="fa-brands fa-whatsapp"></i> Inquiry
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Hero Showcase Section -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-tag">Official Showroom</span>
+                <h1 class="hero-title">EXPLORE THE<br><span>ALL SPORTS</span> CATALOG</h1>
+                <p class="hero-desc">Muddinapalya's leading showroom for genuine sports equipment. Browse our comprehensive product listing below and inquire about stock availability instantly on WhatsApp.</p>
+                <div class="hero-buttons">
+                    <a href="#catalog" class="btn btn-primary">Browse Catalog <i class="fa-solid fa-chevron-down"></i></a>
+                    <a href="tel:+919710505057" class="btn btn-secondary"><i class="fa-solid fa-phone"></i> Call Showroom</a>
+                </div>
+            </div>
+            <div class="hero-img-box">
+                <div class="hero-circle-bg"></div>
+                <!-- Premium sports hero composite image -->
+                <img src="images/hero_banner.png" alt="All Sports Showroom Banner" class="hero-banner-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Circular Categories Section (template circular widgets) -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <div class="categories-grid">
+                
+                <div class="category-card cricket" onclick="filterCategory('cricket')">
+                    <div class="category-circle">
+                        <i class="fa-solid fa-bat">🏏</i>
+                    </div>
+                    <h3 class="category-title">Cricket</h3>
+                </div>
+
+                <div class="category-card rackets" onclick="filterCategory('rackets')">
+                    <div class="category-circle">
+                        <i class="fa-solid fa-table-tennis-paddle-ball">🏸</i>
+                    </div>
+                    <h3 class="category-title">Racket Sports</h3>
+                </div>
+
+                <div class="category-card team" onclick="filterCategory('team')">
+                    <div class="category-circle">
+                        <i class="fa-solid fa-futbol">⚽</i>
+                    </div>
+                    <h3 class="category-title">Team Sports</h3>
+                </div>
+
+                <div class="category-card fitness" onclick="filterCategory('fitness')">
+                    <div class="category-circle">
+                        <i class="fa-solid fa-dumbbell">💪</i>
+                    </div>
+                    <h3 class="category-title">Gym & Fitness</h3>
+                </div>
+
+                <div class="category-card running" onclick="filterCategory('running')">
+                    <div class="category-circle">
+                        <i class="fa-solid fa-person-running">🏃</i>
+                    </div>
+                    <h3 class="category-title">Athletics</h3>
+                </div>
+
+                <div class="category-card accs" onclick="filterCategory('accs')">
+                    <div class="category-circle">
+                        <i class="fa-solid fa-bag-shopping">🎯</i>
+                    </div>
+                    <h3 class="category-title">Accessories</h3>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Dark Inspirational Brand Banner (matching black box in template) -->
+    <section class="brand-banner">
+        <div class="container">
+            <p class="banner-text">
+                Fuel your passion <i class="fa-solid fa-dumbbell"></i> for fitness and adventure with our exclusive showroom items <i class="fa-solid fa-shield-halved"></i> designed to bring your vision to life. No ordering fees, check stock instantly. <i class="fa-solid fa-circle-check"></i>
+            </p>
+        </div>
+    </section>
+
+    <!-- Showroom Inventory Catalog Section -->
+    <section class="catalog" id="catalog">
+        <div class="container">
+            
+            <div class="section-header">
+                <h2 class="section-title">Showroom Catalog</h2>
+                
+                <div class="catalog-search-box">
+                    <input type="text" class="catalog-search-input" id="search-input" placeholder="Search sports items...">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="filter-tabs">
+                <button class="tab-btn active" onclick="filterTab('all', this)">All Items</button>
+                <button class="tab-btn" onclick="filterTab('cricket', this)">Cricket</button>
+                <button class="tab-btn" onclick="filterTab('rackets', this)">Racket Sports</button>
+                <button class="tab-btn" onclick="filterTab('team', this)">Team Sports</button>
+                <button class="tab-btn" onclick="filterTab('fitness', this)">Gym & Fitness</button>
+                <button class="tab-btn" onclick="filterTab('running', this)">Athletics</button>
+                <button class="tab-btn" onclick="filterTab('accs', this)">Accessories</button>
+            </div>
+
+            <!-- Catalog Items Grid -->
+            <div class="catalog-grid" id="catalog-grid">
+                <!-- Javascript will render inventory list here -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Marquee Footer Ticker -->
+    <div class="marquee-footer">
+        <div class="marquee-container">
+            <div class="marquee-text">
+                <span><i class="fa-solid fa-star"></i> PRO-GRADE EQUIPMENT</span>
+                <span><i class="fa-solid fa-trophy"></i> TOURNAMENT TIME</span>
+                <span><i class="fa-solid fa-fire"></i> GEAR UP FOR GLORY</span>
+                <span><i class="fa-solid fa-futbol"></i> SPORTS EQUIPMENT HUB</span>
+                <span><i class="fa-solid fa-star"></i> PRO-GRADE EQUIPMENT</span>
+                <span><i class="fa-solid fa-trophy"></i> TOURNAMENT TIME</span>
+                <span><i class="fa-solid fa-fire"></i> GEAR UP FOR GLORY</span>
+                <span><i class="fa-solid fa-futbol"></i> SPORTS EQUIPMENT HUB</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact & Store Details -->
+    <section class="contact" id="contact">
+        <div class="container contact-grid">
+            
+            <!-- Store Profile Details -->
+            <div class="info-card">
+                <h3 class="info-title">All Sports Showroom</h3>
+                <p class="info-desc">Established in April 2024, All Sports has become Muddinapalya's leading destination for high-quality athletic gear, tournament cricket kits, professional badminton rackets, and home fitness machinery. We provide 100% genuine brands with professional custom stringing and knocking services.</p>
+                
+                <div class="contact-details">
+                    <div class="detail-item">
+                        <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="detail-text">
+                            <h4>Showroom Location</h4>
+                            <p>No. 2222, Muddinapalya Main Road, Gidadakonenahalli, D Group Layout, Nagarbhavi, Annapurneshwari Nagar, Bengaluru, Karnataka 560091</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-icon"><i class="fa-solid fa-clock"></i></div>
+                        <div class="detail-text">
+                            <h4>Showroom Timings</h4>
+                            <p>Open Daily: 9:30 AM to 9:30 PM (Sundays Open)</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="detail-text">
+                            <h4>Call & Mobile Support</h4>
+                            <p>+91 97105 05057 / 097105 05057 (WhatsApp Sourcing)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Google Maps Embed -->
+                <div class="map-wrapper">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.893116812836!2d77.5028448!3d12.9786888!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3d843818e38d%3A0xe1db0bc7538be1a4!2sMuddinapalya%20Main%20Rd%2C%20Bengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1781001000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <!-- Custom Inquiry Form -->
+            <div class="contact-form">
+                <h3 class="info-title">Send Store Inquiry</h3>
+                <p class="info-desc" style="margin-bottom: 20px;">Interested in sizing, wholesale club quotes, or customization services? Type your query below to chat with store staff.</p>
+                
+                <form id="inquiry-form" onsubmit="handleInquiry(event)">
+                    <div class="form-group">
+                        <label class="form-label" for="form-name">Your Name</label>
+                        <input type="text" class="form-control" id="form-name" required placeholder="Enter name">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="form-phone">Mobile Number</label>
+                        <input type="tel" class="form-control" id="form-phone" required placeholder="Enter contact number">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="form-subject">Sports Category</label>
+                        <select class="form-control" id="form-subject">
+                            <option value="Cricket Gear">Cricket Gear</option>
+                            <option value="Rackets Sports">Rackets Sports</option>
+                            <option value="Team Athletics">Team Athletics</option>
+                            <option value="Gym & Fitness">Gym & Fitness</option>
+                            <option value="Athletics & Accessories">Athletics / Accessories</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="form-msg">Requirement Details</label>
+                        <textarea class="form-control" id="form-msg" required placeholder="Specify items, quantities, or customization requests..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">Send Inquiry via WhatsApp <i class="fa-brands fa-whatsapp"></i></button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Floating Contact Widgets -->
+    <a href="tel:+919710505057" class="floating-widget widget-call" aria-label="Call All Sports Now">
+        <i class="fa-solid fa-phone"></i>
+        <span class="tooltip">Call 097105 05057</span>
+    </a>
+
+    <a href="https://wa.me/919710505057?text=Hi%20All%20Sports!%20I'm%20inquiring%20about%20showroom%20sports%20items." target="_blank" class="floating-widget widget-whatsapp" aria-label="WhatsApp Chat with All Sports">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="tooltip">WhatsApp Stock Chat</span>
+    </a>
+
+    <!-- Toast Notification Banner -->
+    <div class="toast" id="toast-notify">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toast-message">Opening WhatsApp chat...</span>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col footer-about">
+                <a href="#" class="logo" style="margin-bottom: 16px;">
+                    <i class="fa-solid fa-bolt"></i>ALL<span>SPORTS</span>
+                </a>
+                <p>Muddinapalya's leading showroom for authentic sports goods, team jerseys, athletic equipment, and fitness accessories. Restringing and repair experts available on-site.</p>
+                <div class="social-links">
+                    <a href="https://facebook.com" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://instagram.com" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://youtube.com" class="social-btn"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Our Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#catalog">Retail Showroom</a></li>
+                    <li><a href="#contact">Bat Knocking & Gripping</a></li>
+                    <li><a href="#contact">Badminton Net Restringing</a></li>
+                    <li><a href="#contact">Club Uniform Sourcing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Inventory Sections</h3>
+                <ul class="footer-links">
+                    <li><a href="#catalog" onclick="filterCategory('cricket')">Cricket Store</a></li>
+                    <li><a href="#catalog" onclick="filterCategory('rackets')">Rackets Center</a></li>
+                    <li><a href="#catalog" onclick="filterCategory('team')">Team Athletics</a></li>
+                    <li><a href="#catalog" onclick="filterCategory('fitness')">Gym & Fitness</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Location Address</h3>
+                <ul class="footer-links" style="color: var(--text-muted); font-size:13px; gap:8px;">
+                    <li><i class="fa-solid fa-location-dot" style="color:var(--primary); margin-right:6px;"></i> No. 2222, Muddinapalya Main Rd</li>
+                    <li>Nagarbhavi, Annapurneshwari Nagar</li>
+                    <li>Bengaluru, Karnataka - 560091</li>
+                    <li><i class="fa-solid fa-phone" style="color:var(--primary); margin-right:6px;"></i> +91 97105 05057</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 <span>ALL SPORTS Showroom</span>. All Rights Reserved. Catalog Model.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Data and Controller -->
+    <script>
+        // Curated, highly stable Unsplash photo ID mapping for every inventory name
+        const photoMap = {
+            // Cricket
+            "English Willow Bats": "1608248597481-496100c80836",
+            "Kashmir Willow Bats": "1531415080290-bc98545ab3ef",
+            "Tennis Ball Cricket Bats": "1540747737956-37872404797a",
+            "Cricket Balls (Leather/Tennis)": "1629285483773-6b5cde2171d7",
+            "Batting Gloves": "1593766788306-2856109aea8a",
+            "Wicket Keeping Gloves": "1593766788306-2856109aea8a",
+            "Batting Pads": "1607990283143-e81e7a2c93ab",
+            "Wicket Keeping Pads": "1607990283143-e81e7a2c93ab",
+            "Helmets": "1568605117036-5fe5e7bab0b7",
+            "Thigh & Arm Guards": "1593766788306-2856109aea8a",
+            "Chest & Abdominal Guards": "1593766788306-2856109aea8a",
+            "Cricket Shoes & Socks": "1606107557195-0e29a4b5b4aa",
+            "Bat Grips & Covers": "1608248597481-496100c80836",
+            "Kit Bags": "1581605405669-fcdf81165afa",
+            "Stumps & Bails": "1587280501635-68a0e82cd5ff",
+            "Practice Nets": "1587280501635-68a0e82cd5ff",
+            "Bowling Machines": "1593766788306-2856109aea8a",
+            "Scorebooks": "1526678967646-07b3d4a259c1",
+            "Training Cones": "1526678967646-07b3d4a259c1",
+
+            // Rackets
+            "Badminton Rackets": "1613918431201-4957b8c2be0b",
+            "Shuttlecocks (Nylon/Feather)": "1626224583764-f87db24ac4ea",
+            "Badminton Shoes": "1606107557195-0e29a4b5b4aa",
+            "Grip Tapes": "1595435934249-5df7ed86e1c0",
+            "Racket Covers": "1553062407-98eeb64c6a62",
+            "Stringing Accessories": "1580748141549-71748dbe0bdc",
+            "Tennis Rackets": "1622279457486-62dcc4a4b1fa",
+            "Tennis Balls": "1595435934249-5df7ed86e1c0",
+            "Tennis Shoes & Bags": "1553062407-98eeb64c6a62",
+            "Tennis Overgrips & Strings": "1595435934249-5df7ed86e1c0",
+            "TT Bats/Paddles": "1534067783941-51c9c23eccfd",
+            "TT Balls & Nets": "1534067783941-51c9c23eccfd",
+            "TT Rubbers & Tables": "1534067783941-51c9c23eccfd",
+            "Squash Rackets & Balls": "1622279457486-62dcc4a4b1fa",
+            "Squash Shoes & Bags": "1606107557195-0e29a4b5b4aa",
+
+            // Team Sports
+            "Footballs": "1508098682722-e99c43a406b2",
+            "Football Boots": "1511886929837-354d827aae26",
+            "Goalkeeper Gloves": "1593766788306-2856109aea8a",
+            "Shin Guards": "1607990283143-e81e7a2c93ab",
+            "Training Bibs": "1511886929837-354d827aae26",
+            "Goal Posts & Nets": "1508098682722-e99c43a406b2",
+            "Basketballs": "1546519638-68e109498ffc",
+            "Basketball Shoes": "1608231387042-66d1773070a5",
+            "Basketball Nets & Pumps": "1546519638-68e109498ffc",
+            "Volleyballs": "1592656094270-b972cb7642c6",
+            "Volleyball Nets & Knee Guards": "1592656094270-b972cb7642c6",
+            "Hockey Sticks & Balls": "1580748141549-71748dbe0bdc",
+            "Hockey Goalkeeping Equipment": "1580748141549-71748dbe0bdc",
+            "Kabaddi Jerseys": "1511886929837-354d827aae26",
+            "Kabaddi Training Mats & Supports": "1607990283143-e81e7a2c93ab",
+
+            // Gym & Fitness
+            "Dumbbells": "1638536532686-d610adfc8e5c",
+            "Barbells & Weight Plates": "1517838277536-f5f99be501cd",
+            "Kettlebells": "1517838277536-f5f99be501cd",
+            "Weight Benches & Racks": "1517838277536-f5f99be501cd",
+            "Power Cages & Squat Racks": "1517838277536-f5f99be501cd",
+            "Resistance Bands": "1517838277536-f5f99be501cd",
+            "Treadmills": "1578762560072-05e04514d368",
+            "Exercise Bikes": "1591741535018-d042766c62eb",
+            "Cross Trainers": "1578762560072-05e04514d368",
+            "Skipping Ropes & Steppers": "1517838277536-f5f99be501cd",
+            "Medicine & Slam Balls": "1546519638-68e109498ffc",
+            "Battle Ropes": "1517838277536-f5f99be501cd",
+            "Agility Ladders & Boxes": "1517838277536-f5f99be501cd",
+            "TRX Suspension Trainers": "1517838277536-f5f99be501cd",
+            "Yoga Mats & Blocks": "1592432678016-e910b452f9a2",
+            "Foam Rollers": "1592432678016-e910b452f9a2",
+            "Massage Guns": "1616398337249-c123d8190e48",
+            "Gym Gloves & Belts": "1517838277536-f5f99be501cd",
+            "Wrist, Knee & Joint Supports": "1607990283143-e81e7a2c93ab",
+
+            // Running
+            "Running Shoes": "1542291026-7eec264c27ff",
+            "Track Spikes": "1542291026-7eec264c27ff",
+            "Stopwatches": "1526678967646-07b3d4a259c1",
+            "Relay Batons": "1526678967646-07b3d4a259c1",
+            "Hurdles": "1578762560072-05e04514d368",
+            "Javelins": "1578762560072-05e04514d368",
+            "Shot Puts & Discus": "1546519638-68e109498ffc",
+            "Measuring Tapes": "1526678967646-07b3d4a259c1",
+
+            // Accessories
+            "Sports Bags & Backpacks": "1553062407-98eeb64c6a62",
+            "Water Bottles & Shakers": "1602143407151-7111542de6e8",
+            "Sports Towels & Socks": "1582966772680-860e372bb558",
+            "Sports Jerseys & Caps": "1511886929837-354d827aae26",
+            "Sports Sunglasses": "1511499767153-a1d89e74bb72",
+            "First Aid Kits": "1603398938378-e54eab446dde",
+            "Sports Nutrition & Shakers": "1602143407151-7111542de6e8"
+        };
+
+        // Inventory Data structure (Comprehensive list matching all categories)
+        const inventory = [
+            // Cricket
+            { name: "English Willow Bats", category: "cricket", tag: "Premium Bats", color: "var(--theme-cricket)" },
+            { name: "Kashmir Willow Bats", category: "cricket", tag: "Intermediate Bats", color: "var(--theme-cricket)" },
+            { name: "Tennis Ball Cricket Bats", category: "cricket", tag: "Lightweight Bats", color: "var(--theme-cricket)" },
+            { name: "Cricket Balls (Leather/Tennis)", category: "cricket", tag: "Match Balls", color: "var(--theme-cricket)" },
+            { name: "Batting Gloves", category: "cricket", tag: "Protective Gear", color: "var(--theme-cricket)" },
+            { name: "Wicket Keeping Gloves", category: "cricket", tag: "Keeper Gear", color: "var(--theme-cricket)" },
+            { name: "Batting Pads", category: "cricket", tag: "Protective Gear", color: "var(--theme-cricket)" },
+            { name: "Wicket Keeping Pads", category: "cricket", tag: "Keeper Gear", color: "var(--theme-cricket)" },
+            { name: "Helmets", category: "cricket", tag: "Head Safety", color: "var(--theme-cricket)" },
+            { name: "Thigh & Arm Guards", category: "cricket", tag: "Body Protection", color: "var(--theme-cricket)" },
+            { name: "Chest & Abdominal Guards", category: "cricket", tag: "Body Protection", color: "var(--theme-cricket)" },
+            { name: "Cricket Shoes & Socks", category: "cricket", tag: "Footwear", color: "var(--theme-cricket)" },
+            { name: "Bat Grips & Covers", category: "cricket", tag: "Accessories", color: "var(--theme-cricket)" },
+            { name: "Kit Bags", category: "cricket", tag: "Gear Bags", color: "var(--theme-cricket)" },
+            { name: "Stumps & Bails", category: "cricket", tag: "Field Equipment", color: "var(--theme-cricket)" },
+            { name: "Practice Nets", category: "cricket", tag: "Practice Gear", color: "var(--theme-cricket)" },
+            { name: "Bowling Machines", category: "cricket", tag: "Automation", color: "var(--theme-cricket)" },
+            { name: "Scorebooks", category: "cricket", tag: "Match Records", color: "var(--theme-cricket)" },
+            { name: "Training Cones", category: "cricket", tag: "Drills Gear", color: "var(--theme-cricket)" },
+
+            // Racket Sports
+            { name: "Badminton Rackets", category: "rackets", tag: "Badminton", color: "var(--theme-rackets)" },
+            { name: "Shuttlecocks (Nylon/Feather)", category: "rackets", tag: "Badminton", color: "var(--theme-rackets)" },
+            { name: "Badminton Shoes", category: "rackets", tag: "Footwear", color: "var(--theme-rackets)" },
+            { name: "Grip Tapes", category: "rackets", tag: "Grips", color: "var(--theme-rackets)" },
+            { name: "Racket Covers", category: "rackets", tag: "Bags & Covers", color: "var(--theme-rackets)" },
+            { name: "Stringing Accessories", category: "rackets", tag: "Maintenance", color: "var(--theme-rackets)" },
+            { name: "Tennis Rackets", category: "rackets", tag: "Tennis", color: "var(--theme-rackets)" },
+            { name: "Tennis Balls", category: "rackets", tag: "Tennis Balls", color: "var(--theme-rackets)" },
+            { name: "Tennis Shoes & Bags", category: "rackets", tag: "Tennis Gear", color: "var(--theme-rackets)" },
+            { name: "Tennis Overgrips & Strings", category: "rackets", tag: "Tennis", color: "var(--theme-rackets)" },
+            { name: "TT Bats/Paddles", category: "rackets", tag: "Table Tennis", color: "var(--theme-rackets)" },
+            { name: "TT Balls & Nets", category: "rackets", tag: "Table Tennis", color: "var(--theme-rackets)" },
+            { name: "TT Rubbers & Tables", category: "rackets", tag: "Table Tennis", color: "var(--theme-rackets)" },
+            { name: "Squash Rackets & Balls", category: "rackets", tag: "Squash", color: "var(--theme-rackets)" },
+            { name: "Squash Shoes & Bags", category: "rackets", tag: "Squash Gear", color: "var(--theme-rackets)" },
+
+            // Team Sports
+            { name: "Footballs", category: "team", tag: "Football", color: "var(--theme-team)" },
+            { name: "Football Boots", category: "team", tag: "Footwear", color: "var(--theme-team)" },
+            { name: "Goalkeeper Gloves", category: "team", tag: "Gloves", color: "var(--theme-team)" },
+            { name: "Shin Guards", category: "team", tag: "Protection", color: "var(--theme-team)" },
+            { name: "Training Bibs", category: "team", tag: "Uniforms", color: "var(--theme-team)" },
+            { name: "Goal Posts & Nets", category: "team", tag: "Goal Setup", color: "var(--theme-team)" },
+            { name: "Basketballs", category: "team", tag: "Basketball", color: "var(--theme-team)" },
+            { name: "Basketball Shoes", category: "team", tag: "Footwear", color: "var(--theme-team)" },
+            { name: "Basketball Nets & Pumps", category: "team", tag: "Setup Gear", color: "var(--theme-team)" },
+            { name: "Volleyballs", category: "team", tag: "Volleyball", color: "var(--theme-team)" },
+            { name: "Volleyball Nets & Knee Guards", category: "team", tag: "Volleyball Gear", color: "var(--theme-team)" },
+            { name: "Hockey Sticks & Balls", category: "team", tag: "Hockey", color: "var(--theme-team)" },
+            { name: "Hockey Goalkeeping Equipment", category: "team", tag: "Hockey Safety", color: "var(--theme-team)" },
+            { name: "Kabaddi Jerseys", category: "team", tag: "Kabaddi", color: "var(--theme-team)" },
+            { name: "Kabaddi Training Mats & Supports", category: "team", tag: "Supports", color: "var(--theme-team)" },
+
+            // Gym & Fitness
+            { name: "Dumbbells", category: "fitness", tag: "Strength Training", color: "var(--theme-fitness)" },
+            { name: "Barbells & Weight Plates", category: "fitness", tag: "Strength Training", color: "var(--theme-fitness)" },
+            { name: "Kettlebells", category: "fitness", tag: "Strength Training", color: "var(--theme-fitness)" },
+            { name: "Weight Benches & Racks", category: "fitness", tag: "Gym Setup", color: "var(--theme-fitness)" },
+            { name: "Power Cages & Squat Racks", category: "fitness", tag: "Heavy Duty", color: "var(--theme-fitness)" },
+            { name: "Resistance Bands", category: "fitness", tag: "Tension Training", color: "var(--theme-fitness)" },
+            { name: "Treadmills", category: "fitness", tag: "Cardio", color: "var(--theme-fitness)" },
+            { name: "Exercise Bikes", category: "fitness", tag: "Cardio", color: "var(--theme-fitness)" },
+            { name: "Cross Trainers", category: "fitness", tag: "Cardio", color: "var(--theme-fitness)" },
+            { name: "Skipping Ropes & Steppers", category: "fitness", tag: "Cardio", color: "var(--theme-fitness)" },
+            { name: "Medicine & Slam Balls", category: "fitness", tag: "Functional", color: "var(--theme-fitness)" },
+            { name: "Battle Ropes", category: "fitness", tag: "Functional", color: "var(--theme-fitness)" },
+            { name: "Agility Ladders & Boxes", category: "fitness", tag: "Agility", color: "var(--theme-fitness)" },
+            { name: "TRX Suspension Trainers", category: "fitness", tag: "Functional", color: "var(--theme-fitness)" },
+            { name: "Yoga Mats & Blocks", category: "fitness", tag: "Yoga", color: "var(--theme-fitness)" },
+            { name: "Foam Rollers", category: "fitness", tag: "Wellness", color: "var(--theme-fitness)" },
+            { name: "Massage Guns", category: "fitness", tag: "Recovery Tech", color: "var(--theme-fitness)" },
+            { name: "Gym Gloves & Belts", category: "fitness", tag: "Accessories", color: "var(--theme-fitness)" },
+            { name: "Wrist, Knee & Joint Supports", category: "fitness", tag: "Joint Support", color: "var(--theme-fitness)" },
+
+            // Running
+            { name: "Running Shoes", category: "running", tag: "Footwear", color: "var(--theme-running)" },
+            { name: "Track Spikes", category: "running", tag: "Track & Field", color: "var(--theme-running)" },
+            { name: "Stopwatches", category: "running", tag: "Timers", color: "var(--theme-running)" },
+            { name: "Relay Batons", category: "running", tag: "Track & Field", color: "var(--theme-running)" },
+            { name: "Hurdles", category: "running", tag: "Track & Field", color: "var(--theme-running)" },
+            { name: "Javelins", category: "running", tag: "Throws", color: "var(--theme-running)" },
+            { name: "Shot Puts & Discus", category: "running", tag: "Throws", color: "var(--theme-running)" },
+            { name: "Measuring Tapes", category: "running", tag: "Field Gear", color: "var(--theme-running)" },
+
+            // Accessories
+            { name: "Sports Bags & Backpacks", category: "accs", tag: "Storage", color: "var(--theme-accs)" },
+            { name: "Water Bottles & Shakers", category: "accs", tag: "Hydration", color: "var(--theme-accs)" },
+            { name: "Sports Towels & Socks", category: "accs", tag: "Apparel", color: "var(--theme-accs)" },
+            { name: "Sports Jerseys & Caps", category: "accs", tag: "Apparel", color: "var(--theme-accs)" },
+            { name: "Sports Sunglasses", category: "accs", tag: "Eyewear", color: "var(--theme-accs)" },
+            { name: "First Aid Kits", category: "accs", tag: "Medical Safety", color: "var(--theme-accs)" },
+            { name: "Sports Nutrition & Shakers", category: "accs", tag: "Supplements", color: "var(--theme-accs)" }
+        ];
+
+        // Map real images to inventory objects dynamically
+        inventory.forEach(item => {
+            const photoId = photoMap[item.name] || "1508098682722-e99c43a406b2"; // Default sport composite image if not matched
+            item.image = `https://images.unsplash.com/photo-${photoId}?w=250&auto=format&fit=crop&q=60`;
+        });
+
+        // Global DOM Elements
+        const catalogGrid = document.getElementById('catalog-grid');
+        const searchInput = document.getElementById('search-input');
+        const toastNotify = document.getElementById('toast-notify');
+        const toastMessage = document.getElementById('toast-message');
+
+        let activeTab = 'all';
+        let searchQuery = '';
+
+        // Render Showroom Catalog Cards
+        function renderCatalog() {
+            catalogGrid.innerHTML = '';
+
+            const filtered = inventory.filter(item => {
+                const matchesCategory = (activeTab === 'all' || item.category === activeTab);
+                const matchesSearch = item.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                                      item.tag.toLowerCase().includes(searchQuery.toLowerCase());
+                return matchesCategory && matchesSearch;
+            });
+
+            if (filtered.length === 0) {
+                catalogGrid.innerHTML = `
+                    <div style="grid-column: 1/-1; text-align: center; padding: 50px; color: var(--text-muted);">
+                        <i class="fa-solid fa-face-frown" style="font-size: 40px; color: var(--glass-border); margin-bottom: 16px; display: block;"></i>
+                        <p>No inventory items match your search.</p>
+                        <button onclick="resetSearch()" class="btn btn-primary" style="margin-top: 14px; padding: 6px 16px; font-size:12px;">View All Items</button>
+                    </div>
+                `;
+                return;
+            }
+
+            filtered.forEach(item => {
+                const card = document.createElement('div');
+                card.className = 'catalog-card';
+                card.style.setProperty('--theme-color', item.color);
+                
+                card.innerHTML = `
+                    <div style="width:100%;">
+                        <div class="card-tag">${item.tag}</div>
+                        <div class="card-img-box">
+                            <img src="${item.image}" alt="${item.name}" loading="lazy">
+                        </div>
+                        <h3 class="card-name">${item.name}</h3>
+                    </div>
+                    <button class="card-inquire-btn" onclick="inquireItem('${item.name}')">
+                        <i class="fa-brands fa-whatsapp"></i> Inquire Stock
+                    </button>
+                `;
+                
+                catalogGrid.appendChild(card);
+            });
+        }
+
+        // WhatsApp direct stock message compiler
+        function inquireItem(itemName) {
+            const storeNumber = "919710505057";
+            const textMsg = `Hi All Sports! I am inquiring about the availability of "${itemName}" at your Muddinapalya showroom. Can you please confirm the current stock and options available?`;
+            
+            showToast(`Opening WhatsApp for: ${itemName}`);
+            const encoded = encodeURIComponent(textMsg);
+            const waUrl = `https://wa.me/${storeNumber}?text=${encoded}`;
+            window.open(waUrl, '_blank');
+        }
+
+        // Search Input listeners
+        searchInput.addEventListener('input', (e) => {
+            searchQuery = e.target.value;
+            renderCatalog();
+        });
+
+        function resetSearch() {
+            searchInput.value = '';
+            searchQuery = '';
+            renderCatalog();
+        }
+
+        // Filter categories functions
+        function filterTab(category, btn) {
+            activeTab = category;
+            
+            // Set active class
+            const tabButtons = document.querySelectorAll('.tab-btn');
+            tabButtons.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            renderCatalog();
+        }
+
+        function filterCategory(category) {
+            activeTab = category;
+            
+            // Highlight matching tab button
+            const tabButtons = document.querySelectorAll('.tab-btn');
+            tabButtons.forEach(b => {
+                if (b.getAttribute('onclick').includes(`'${category}'`)) {
+                    b.classList.add('active');
+                } else {
+                    b.classList.remove('active');
+                }
+            });
+
+            renderCatalog();
+            
+            // Scroll to catalog grid
+            document.getElementById('catalog').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Custom Toast Notifications
+        function showToast(msg) {
+            toastMessage.textContent = msg;
+            toastNotify.classList.add('show');
+            setTimeout(() => {
+                toastNotify.classList.remove('show');
+            }, 3000);
+        }
+
+        // General WhatsApp Inquiry Form compilation
+        function handleInquiry(e) {
+            e.preventDefault();
+            const name = document.getElementById('form-name').value;
+            const phone = document.getElementById('form-phone').value;
+            const category = document.getElementById('form-subject').value;
+            const msg = document.getElementById('form-msg').value;
+
+            let inquiryText = `*ALL SPORTS SHOWROOM - CATALOG INQUIRY*\n`;
+            inquiryText += `----------------------------\n`;
+            inquiryText += `*Name:* ${name}\n`;
+            inquiryText += `*Phone:* ${phone}\n`;
+            inquiryText += `*Interest:* ${category}\n`;
+            inquiryText += `*Details:* ${msg}\n`;
+            inquiryText += `----------------------------\n`;
+            inquiryText += `Requesting pricing/availability check.`;
+
+            const storeNumber = "919710505057";
+            const encoded = encodeURIComponent(inquiryText);
+            const waUrl = `https://wa.me/${storeNumber}?text=${encoded}`;
+            window.open(waUrl, '_blank');
+            
+            showToast("Opening WhatsApp chat...");
+            document.getElementById('inquiry-form').reset();
+        }
+
+        // Hamburger mobile navbar menu trigger
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.getElementById('nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('open');
+            const icon = menuToggle.querySelector('i');
+            if (navLinks.classList.contains('open')) {
+                icon.className = 'fa-solid fa-xmark';
+            } else {
+                icon.className = 'fa-solid fa-bars';
+            }
+        });
+
+        // Close mobile navbar on links click
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+                link.classList.add('active');
+                
+                navLinks.classList.remove('open');
+                menuToggle.querySelector('i').className = 'fa-solid fa-bars';
+            });
+        });
+
+        // Scrolling header behavior
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 40) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Load Showroom items on startup
+        window.addEventListener('DOMContentLoaded', () => {
+            renderCatalog();
+        });
+    </script>
+</body>
+</html>
